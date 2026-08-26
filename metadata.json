@@ -1,0 +1,7 @@
+{
+  "name": "World OS",
+  "description": "Enterprise Multi-OS Business Super App with Appwrite backend and Cloudinary media management",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
